@@ -14,6 +14,15 @@
     "standard": "*",
     "tape": "^5.0.1"
   },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "require": "./index.js",
+      "default": "./index.js"
+    },
+    "./index.js": "./index.js",
+    "./package.json": "./package.json"
+  },
   "homepage": "https://github.com/feross/safe-buffer",
   "keywords": [
     "buffer",
@@ -29,7 +38,7 @@
   "types": "index.d.ts",
   "repository": {
     "type": "git",
-    "url": "git://github.com/feross/safe-buffer.git"
+    "url": "git+https://github.com/feross/safe-buffer.git"
   },
   "scripts": {
     "test": "standard && tape test/*.js"
